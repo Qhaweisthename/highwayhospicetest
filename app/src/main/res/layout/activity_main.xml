@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/MainmenuerootView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- Logo -->
+
+        <!-- Make a Donation -->
+        <Button
+            android:id="@+id/btnMainMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Main Menu"
+            android:fontFamily="sans-serif"
+            android:textAllCaps="false"
+            android:textStyle="normal"
+            android:textSize="17sp"
+            android:textColor="#FFFFFF"
+            android:background="#EF5B25"
+            android:layout_marginBottom="12dp" />
+
+
+
+    </LinearLayout>
+</FrameLayout>

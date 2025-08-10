@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Needed for PayFast, Firebase, and any network requests -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HighwayHospiceFunctionality">
+
+        <!-- Donation complete screen (internal only) -->
+        <activity
+            android:name=".DonationComplete"
+            android:exported="false" />
+
+        <!-- Main host activity (fragments live here) -->
+        <activity
+            android:name=".MainMenu"
+            android:exported="true"
+            android:launchMode="singleTop">
+
+            <!-- Make THIS the launcher -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+
+            <!-- PayFast RETURN deep link -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="highwayhospice"
+                    android:host="payfast-return"/>
+            </intent-filter>
+
+            <!-- PayFast CANCEL deep link -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="highwayhospice"
+                    android:host="payfast-cancel"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Optional: keep if used elsewhere (not launcher) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+    </application>
+</manifest>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/MainmenuerootView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/logoImageView"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/hospice_logo"
+            android:contentDescription="Logo"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnDonate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Make a donation"
+            android:fontFamily="sans-serif"
+            android:textAllCaps="false"
+            android:textStyle="normal"
+            android:textSize="17sp"
+            android:textColor="#FFFFFF"
+            android:background="#EF5B25"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnEvents"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View upcoming events"
+            android:fontFamily="sans-serif"
+            android:textAllCaps="false"
+            android:textStyle="normal"
+            android:textSize="17sp"
+            android:textColor="#FFFFFF"
+            android:background="#204B86"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnAuctions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Auctions"
+            android:fontFamily="sans-serif"
+            android:textAllCaps="false"
+            android:textStyle="normal"
+            android:textSize="17sp"
+            android:textColor="#FFFFFF"
+            android:background="#204B86"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnClub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2000's Club"
+            android:fontFamily="sans-serif"
+            android:textAllCaps="false"
+            android:textStyle="normal"
+            android:textSize="17sp"
+            android:textColor="#FFFFFF"
+            android:background="#204B86"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Admin"
+            android:fontFamily="sans-serif"
+            android:textAllCaps="false"
+            android:textStyle="normal"
+            android:textSize="17sp"
+            android:textColor="#FFFFFF"
+            android:background="#204B86"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnFeedback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Send feedback"
+            android:fontFamily="sans-serif"
+            android:textAllCaps="false"
+            android:textStyle="normal"
+            android:textSize="17sp"
+            android:textColor="#FFFFFF"
+            android:background="#1C6B3D"
+            android:layout_marginBottom="12dp" />
+
+    </LinearLayout>
+</FrameLayout>

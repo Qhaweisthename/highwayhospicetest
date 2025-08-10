@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "901705351374",
+    "project_id": "highwayhospice-816ba",
+    "storage_bucket": "highwayhospice-816ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:901705351374:android:8e077bd476a16e4347109f",
+        "android_client_info": {
+          "package_name": "com.example.highwayhospicefunctionality"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiyriYNX1gspmdN0ZVD_CsDO3qmO1Sa4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
